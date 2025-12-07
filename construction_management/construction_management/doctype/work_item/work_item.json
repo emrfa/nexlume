@@ -1,0 +1,60 @@
+{
+    "actions": [],
+    "autoname": "field:work_item_name",
+    "creation": "2024-12-06 13:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "work_item_name",
+        "section_break_ahs",
+        "ahs_details"
+    ],
+    "fields": [
+        {
+            "fieldname": "work_item_name",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "in_standard_filter": 1,
+            "label": "Work Item Name",
+            "reqd": 1,
+            "unique": 1
+        },
+        {
+            "fieldname": "section_break_ahs",
+            "fieldtype": "Section Break",
+            "label": "AHS Details"
+        },
+        {
+            "fieldname": "ahs_details",
+            "fieldtype": "Table",
+            "label": "AHS Details",
+            "options": "Work Item AHS"
+        }
+    ],
+    "index_web_pages_for_search": 1,
+    "links": [],
+    "modified": "2024-12-06 13:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Construction Management",
+    "name": "Work Item",
+    "naming_rule": "By fieldname",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        }
+    ],
+    "search_fields": "work_item_name",
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "states": []
+}

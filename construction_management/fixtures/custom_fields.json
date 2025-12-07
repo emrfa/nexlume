@@ -1,0 +1,191 @@
+[
+    {
+        "doctype": "Custom Field",
+        "name": "Quotation Item-ahs_code",
+        "fieldname": "ahs_code",
+        "fieldtype": "Data",
+        "insert_after": "item_code",
+        "label": "Code",
+        "module": "Construction Management",
+        "dt": "Quotation Item",
+        "in_list_view": 1
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Quotation Item-is_section",
+        "default": "0",
+        "fieldname": "is_section",
+        "fieldtype": "Check",
+        "insert_after": "ahs_code",
+        "label": "Is Section",
+        "module": "Construction Management",
+        "dt": "Quotation Item"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Quotation Item-indent",
+        "default": "0",
+        "fieldname": "indent",
+        "fieldtype": "Int",
+        "insert_after": "is_section",
+        "label": "Indent Level",
+        "module": "Construction Management",
+        "dt": "Quotation Item"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Quotation Item-ahs_reference",
+        "fieldname": "ahs_reference",
+        "fieldtype": "Link",
+        "insert_after": "indent",
+        "label": "AHS Reference",
+        "module": "Construction Management",
+        "options": "AHS",
+        "dt": "Quotation Item"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Quotation-rab_builder_html",
+        "fieldname": "rab_builder_html",
+        "fieldtype": "HTML",
+        "insert_after": "items_section",
+        "label": "RAB Builder",
+        "module": "Construction Management",
+        "dt": "Quotation",
+        "depends_on": "eval:doc.order_type == 'Construction'"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Quotation-project_location",
+        "fieldname": "project_location",
+        "fieldtype": "Data",
+        "insert_after": "transaction_date",
+        "label": "Project Location",
+        "module": "Construction Management",
+        "dt": "Quotation"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Quotation-project_resources_html",
+        "fieldname": "project_resources_html",
+        "fieldtype": "HTML",
+        "insert_after": "rab_builder_html",
+        "label": "Project Resources",
+        "module": "Construction Management",
+        "dt": "Quotation",
+        "depends_on": "eval:doc.order_type == 'Construction'"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Quotation-project_resource_data",
+        "fieldname": "project_resource_data",
+        "fieldtype": "Code",
+        "options": "JSON",
+        "insert_after": "project_resources_html",
+        "label": "Project Resource Data",
+        "module": "Construction Management",
+        "dt": "Quotation",
+        "hidden": 1
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Quotation-rab_structure_data",
+        "fieldname": "rab_structure_data",
+        "fieldtype": "Code",
+        "options": "JSON",
+        "insert_after": "project_resource_data",
+        "label": "RAB Structure Data",
+        "module": "Construction Management",
+        "dt": "Quotation",
+        "hidden": 1
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Sales Order-rab_builder_html",
+        "fieldname": "rab_builder_html",
+        "fieldtype": "HTML",
+        "insert_after": "items_section",
+        "label": "RAB Builder",
+        "module": "Construction Management",
+        "dt": "Sales Order",
+        "depends_on": "eval:doc.order_type == 'Construction'"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Sales Order-project_location",
+        "fieldname": "project_location",
+        "fieldtype": "Data",
+        "insert_after": "transaction_date",
+        "label": "Project Location",
+        "module": "Construction Management",
+        "dt": "Sales Order"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Sales Order-project_resource_data",
+        "fieldname": "project_resource_data",
+        "fieldtype": "Code",
+        "options": "JSON",
+        "insert_after": "project_resources_html",
+        "label": "Project Resource Data",
+        "module": "Construction Management",
+        "dt": "Sales Order",
+        "hidden": 1
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Sales Order-rab_structure_data",
+        "fieldname": "rab_structure_data",
+        "fieldtype": "Code",
+        "options": "JSON",
+        "insert_after": "project_resource_data",
+        "label": "RAB Structure Data",
+        "module": "Construction Management",
+        "dt": "Sales Order",
+        "hidden": 1
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Sales Order Item-ahs_code",
+        "fieldname": "ahs_code",
+        "fieldtype": "Data",
+        "insert_after": "item_code",
+        "label": "Code",
+        "module": "Construction Management",
+        "dt": "Sales Order Item",
+        "in_list_view": 1
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Sales Order Item-is_section",
+        "default": "0",
+        "fieldname": "is_section",
+        "fieldtype": "Check",
+        "insert_after": "ahs_code",
+        "label": "Is Section",
+        "module": "Construction Management",
+        "dt": "Sales Order Item"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Sales Order Item-indent",
+        "default": "0",
+        "fieldname": "indent",
+        "fieldtype": "Int",
+        "insert_after": "is_section",
+        "label": "Indent Level",
+        "module": "Construction Management",
+        "dt": "Sales Order Item"
+    },
+    {
+        "doctype": "Custom Field",
+        "name": "Sales Order Item-ahs_reference",
+        "fieldname": "ahs_reference",
+        "fieldtype": "Link",
+        "insert_after": "indent",
+        "label": "AHS Reference",
+        "module": "Construction Management",
+        "options": "AHS",
+        "dt": "Sales Order Item"
+    }
+]

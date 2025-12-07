@@ -1,0 +1,73 @@
+{
+ "app": "construction_management",
+ "creation": "2025-12-05 00:44:35.112026",
+ "docstatus": 0,
+ "doctype": "Workspace Sidebar",
+ "header_icon": "building",
+ "idx": 0,
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "home",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Home",
+   "link_to": "Construction Management",
+   "link_type": "Workspace",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "icon": "library-big",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "AHS Library",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Section Break"
+  },
+  {
+   "child": 1,
+   "collapsible": 1,
+   "icon": "",
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "AHS",
+   "link_to": "AHS",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 1,
+   "collapsible": 1,
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Work Types",
+   "link_to": "Work Type",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 1,
+   "collapsible": 1,
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Work Items",
+   "link_to": "Work Item",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-12-06 19:57:09.771447",
+ "modified_by": "Administrator",
+ "module": "Construction Management",
+ "name": "Construction Management",
+ "owner": "Administrator",
+ "title": "Construction Management"
+}

@@ -1,0 +1,21 @@
+[
+ {
+  "app": "construction_management",
+  "docstatus": 0,
+  "doctype": "Desktop Icon",
+  "hidden": 0,
+  "icon": "building",
+  "icon_type": "Link",
+  "label": "Construction Management",
+  "link": null,
+  "link_to": "Construction Management",
+  "link_type": "Workspace",
+  "logo_url": null,
+  "modified": "2025-12-05 00:58:00",
+  "name": "Construction Management",
+  "parent_icon": null,
+  "roles": [],
+  "sidebar": "",
+  "standard": 1
+ }
+]

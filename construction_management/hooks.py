@@ -7,26 +7,34 @@ app_license = "mit"
 
 # Apps
 # ------------------
-
-# required_apps = []
+# application home page (will override Website Settings)
+app_home = "/app/construction-management"
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "construction_management",
-# 		"logo": "/assets/construction_management/logo.png",
-# 		"title": "Construction Management",
-# 		"route": "/construction_management",
-# 		"has_permission": "construction_management.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "construction_management",
+		"logo": "/assets/construction_management/logo.png",
+		"title": "Construction Management",
+		"route": "/app/construction-management"
+	}
+]
+
+# Fixtures
+# --------
+fixtures = [
+	{"dt": "Desktop Icon", "filters": [["name", "=", "Construction Management"]]},
+	{"dt": "Workspace Sidebar", "filters": [["name", "=", "Construction Management"]]},
+	{"dt": "Custom Field", "filters": [["module", "=", "Construction Management"]]},
+	{"dt": "Property Setter", "filters": [["module", "=", "Construction Management"]]}
+]
 
 # Includes in <head>
 # ------------------
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/construction_management/css/construction_management.css"
-# app_include_js = "/assets/construction_management/js/construction_management.js"
+app_include_js = "/assets/construction_management/js/sidebar_fix.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/construction_management/css/construction_management.css"
@@ -43,7 +51,11 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+# include js in doctype views
+doctype_js = {
+    "Quotation": "public/js/quotation_rab.js",
+    "Sales Order": "public/js/sales_order_rab.js"
+}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}

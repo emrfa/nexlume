@@ -1,0 +1,24 @@
+[
+    {
+        "doctype": "Property Setter",
+        "name": "Quotation-order_type-options",
+        "doctype_or_field": "DocField",
+        "field_name": "order_type",
+        "property": "options",
+        "property_type": "Small Text",
+        "value": "Sales\nMaintenance\nShopping Cart\nConstruction",
+        "doc_type": "Quotation",
+        "module": "Construction Management"
+    },
+    {
+        "doctype": "Property Setter",
+        "name": "Sales Order-order_type-options",
+        "doctype_or_field": "DocField",
+        "field_name": "order_type",
+        "property": "options",
+        "property_type": "Small Text",
+        "value": "Sales\nMaintenance\nShopping Cart\nConstruction",
+        "doc_type": "Sales Order",
+        "module": "Construction Management"
+    }
+]

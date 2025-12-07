@@ -1,0 +1,65 @@
+{
+    "actions": [],
+    "creation": "2024-12-06 13:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "ahs",
+        "ahs_code",
+        "ahs_name",
+        "uom"
+    ],
+    "fields": [
+        {
+            "fieldname": "ahs",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "AHS",
+            "options": "AHS",
+            "reqd": 1
+        },
+        {
+            "fetch_from": "ahs.ahs_code",
+            "fieldname": "ahs_code",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "label": "AHS Code",
+            "read_only": 1
+        },
+        {
+            "fetch_from": "ahs.ahs_name",
+            "fieldname": "ahs_name",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "label": "AHS Name",
+            "read_only": 1
+        },
+        {
+            "fetch_from": "ahs.uom",
+            "fieldname": "uom",
+            "fieldtype": "Link",
+            "label": "UOM",
+            "options": "UOM",
+            "read_only": 1
+        },
+        {
+            "fieldname": "qty",
+            "fieldtype": "Float",
+            "in_list_view": 1,
+            "label": "Qty",
+            "reqd": 1
+        }
+    ],
+    "index_web_pages_for_search": 1,
+    "istable": 1,
+    "links": [],
+    "modified": "2024-12-06 13:30:00.000000",
+    "modified_by": "Administrator",
+    "module": "Construction Management",
+    "name": "Work Type AHS",
+    "owner": "Administrator",
+    "permissions": [],
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "states": []
+}

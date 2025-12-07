@@ -1,0 +1,193 @@
+{
+    "actions": [],
+    "allow_rename": 1,
+    "autoname": "naming_series:",
+    "creation": "2024-05-22 10:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "section_break_header",
+        "ahs_code",
+        "column_break_1",
+        "ahs_name",
+        "column_break_2",
+        "uom",
+        "column_break_3",
+        "overhead_percent",
+        "section_break_notes",
+        "notes",
+        "section_break_material",
+        "material_details",
+        "total_material_cost",
+        "section_break_labor",
+        "labor_details",
+        "total_labor_cost",
+        "section_break_equipment",
+        "equipment_details",
+        "total_equipment_cost",
+        "section_break_totals",
+        "overhead_amount",
+        "total_cost",
+        "naming_series"
+    ],
+    "fields": [
+        {
+            "fieldname": "section_break_header",
+            "fieldtype": "Section Break",
+            "label": ""
+        },
+        {
+            "fieldname": "ahs_code",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "in_standard_filter": 1,
+            "label": "AHS Code",
+            "reqd": 1
+        },
+        {
+            "fieldname": "column_break_1",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "ahs_name",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "in_standard_filter": 1,
+            "label": "AHS Name",
+            "reqd": 1
+        },
+        {
+            "fieldname": "column_break_2",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "uom",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "UOM",
+            "options": "UOM",
+            "reqd": 1
+        },
+        {
+            "fieldname": "column_break_3",
+            "fieldtype": "Column Break"
+        },
+        {
+            "default": "0",
+            "fieldname": "overhead_percent",
+            "fieldtype": "Percent",
+            "label": "Overhead/Profit (%)"
+        },
+        {
+            "fieldname": "section_break_notes",
+            "fieldtype": "Section Break",
+            "label": ""
+        },
+        {
+            "fieldname": "notes",
+            "fieldtype": "Text",
+            "label": "Notes (Optional)"
+        },
+        {
+            "fieldname": "section_break_material",
+            "fieldtype": "Section Break",
+            "label": "Material"
+        },
+        {
+            "fieldname": "material_details",
+            "fieldtype": "Table",
+            "label": "Material Details",
+            "options": "AHS Item"
+        },
+        {
+            "fieldname": "total_material_cost",
+            "fieldtype": "Currency",
+            "label": "Total Material Cost",
+            "read_only": 1
+        },
+        {
+            "fieldname": "section_break_labor",
+            "fieldtype": "Section Break",
+            "label": "Labor"
+        },
+        {
+            "fieldname": "labor_details",
+            "fieldtype": "Table",
+            "label": "Labor Details",
+            "options": "AHS Labor"
+        },
+        {
+            "fieldname": "total_labor_cost",
+            "fieldtype": "Currency",
+            "label": "Total Labor Cost",
+            "read_only": 1
+        },
+        {
+            "fieldname": "section_break_equipment",
+            "fieldtype": "Section Break",
+            "label": "Equipment"
+        },
+        {
+            "fieldname": "equipment_details",
+            "fieldtype": "Table",
+            "label": "Equipment Details",
+            "options": "AHS Equipment"
+        },
+        {
+            "fieldname": "total_equipment_cost",
+            "fieldtype": "Currency",
+            "label": "Total Equipment Cost",
+            "read_only": 1
+        },
+        {
+            "fieldname": "section_break_totals",
+            "fieldtype": "Section Break",
+            "label": "Totals"
+        },
+        {
+            "fieldname": "overhead_amount",
+            "fieldtype": "Currency",
+            "label": "Overhead Amount",
+            "read_only": 1
+        },
+        {
+            "fieldname": "total_cost",
+            "fieldtype": "Currency",
+            "label": "Total Cost",
+            "read_only": 1
+        },
+        {
+            "fieldname": "naming_series",
+            "fieldtype": "Select",
+            "label": "Naming Series",
+            "options": "AHS-.YYYY.-"
+        }
+    ],
+    "index_web_pages_for_search": 1,
+    "links": [],
+    "modified": "2024-12-06 13:30:00.000000",
+    "modified_by": "Administrator",
+    "module": "Construction Management",
+    "name": "AHS",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        }
+    ],
+    "search_fields": "ahs_code,ahs_name",
+    "show_title_field_in_link": 1,
+    "sort_field": "modified",
+    "sort_order": "DESC",
+    "states": [],
+    "title_field": "ahs_name"
+}

@@ -1,0 +1,39 @@
+{
+    "name": "Construction Management",
+    "owner": "Administrator",
+    "creation": "2025-12-05 00:44:35.112026",
+    "modified": "2025-12-05 00:56:05.904981",
+    "modified_by": "Administrator",
+    "docstatus": 0,
+    "idx": 0,
+    "title": "Construction Management",
+    "header_icon": "building",
+    "app": "construction_management",
+    "for_user": "",
+    "module": "Construction Management",
+    "doctype": "Workspace Sidebar",
+    "items": [
+        {
+            "label": "Home",
+            "link_type": "Workspace",
+            "icon": "home",
+            "type": "Link",
+            "link_to": "Construction Management",
+            "child": 0,
+            "collapsible": 0,
+            "indent": 0,
+            "idx": 1
+        },
+        {
+            "label": "AHS",
+            "link_type": "DocType",
+            "icon": "notebook-tabs",
+            "type": "Link",
+            "link_to": "AHS",
+            "child": 0,
+            "collapsible": 0,
+            "indent": 0,
+            "idx": 2
+        }
+    ]
+}
